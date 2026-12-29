@@ -1,0 +1,24 @@
+[metadata]
+# The agent's work is extending a compiler backend (code, IR passes, ABI).
+category = "software_engineering"
+# Best-case time for a compiler engineer who already knows the legalization
+# approach: implement 128-bit lowering + the System V __int128 ABI, debug the
+# generated assembly, and keep the existing language green. Kept below the
+# agent timeout on purpose.
+expert_time_estimate_hours = 6.0
+
+[verifier]
+# Rebuild QBE, then compile+assemble+link+run the whole hidden corpus plus the
+# existing QBE regression suite. Comfortably bounded; no long compute.
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 18000.0
+
+[environment]
+build_timeout_sec = 6000.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+allow_internet = true

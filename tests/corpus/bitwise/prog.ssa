@@ -1,0 +1,15 @@
+export function o $and128(o %a, o %b) {
+@s
+	%r =o and %a, %b
+	ret %r
+}
+export function o $or128(o %a, o %b) {
+@s
+	%r =o or %a, %b
+	ret %r
+}
+export function o $xor128(o %a, o %b) {
+@s
+	%r =o xor %a, %b
+	ret %r
+}

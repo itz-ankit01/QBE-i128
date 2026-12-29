@@ -1,0 +1,15 @@
+export function o $add128(o %a, o %b) {
+@s
+	%r =o add %a, %b
+	ret %r
+}
+export function o $sub128(o %a, o %b) {
+@s
+	%r =o sub %a, %b
+	ret %r
+}
+export function o $mul128(o %a, o %b) {
+@s
+	%r =o mul %a, %b
+	ret %r
+}

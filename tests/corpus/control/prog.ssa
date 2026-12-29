@@ -1,0 +1,32 @@
+export function o $accum(o %a, w %n) {
+@start
+	%z =o copy 0
+	jmp @loop
+@loop
+	%acc =o phi @start %z, @body %acc2
+	%i =w phi @start 0, @body %i2
+	%c =w csltw %i, %n
+	jnz %c, @body, @end
+@body
+	%acc2 =o add %acc, %a
+	%i2 =w add %i, 1
+	jmp @loop
+@end
+	ret %acc
+}
+export function o $sel(w %c, o %x, o %y) {
+@start
+	jnz %c, @t, @f
+@t
+	jmp @j
+@f
+	jmp @j
+@j
+	%r =o phi @t %x, @f %y
+	ret %r
+}
+export function o $omov(o %a) {
+@s
+	%r =o copy %a
+	ret %r
+}

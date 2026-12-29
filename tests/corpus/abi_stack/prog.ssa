@@ -1,0 +1,12 @@
+export function o $many(l %a1, l %a2, l %a3, l %a4, l %a5, l %a6, o %x, o %y) {
+@s
+	%s1 =l add %a1, %a2
+	%s2 =l add %s1, %a3
+	%s3 =l add %s2, %a4
+	%s4 =l add %s3, %a5
+	%s5 =l add %s4, %a6
+	%e =o extul %s5
+	%t =o add %x, %y
+	%r =o add %t, %e
+	ret %r
+}

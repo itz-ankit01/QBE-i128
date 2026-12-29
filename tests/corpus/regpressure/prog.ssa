@@ -1,0 +1,19 @@
+export function o $rp(o %a, o %b, o %c, o %d) {
+@s
+	%t1 =o add %a, %b
+	%t2 =o add %c, %d
+	%t3 =o mul %a, %c
+	%t4 =o mul %b, %d
+	%t5 =o xor %a, %d
+	%t6 =o and %b, %c
+	%t7 =o add %t1, %t3
+	%t8 =o add %t2, %t4
+	%t9 =o or %t5, %t6
+	%t10 =o mul %t7, %t8
+	%u1 =o add %t10, %t9
+	%u2 =o sub %u1, %a
+	%u3 =o add %u2, %b
+	%u4 =o xor %u3, %c
+	%r =o add %u4, %d
+	ret %r
+}

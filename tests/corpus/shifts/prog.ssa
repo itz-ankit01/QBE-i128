@@ -1,0 +1,15 @@
+export function o $shl128(o %a, w %s) {
+@s
+	%r =o shl %a, %s
+	ret %r
+}
+export function o $shr128(o %a, w %s) {
+@s
+	%r =o shr %a, %s
+	ret %r
+}
+export function o $sar128(o %a, w %s) {
+@s
+	%r =o sar %a, %s
+	ret %r
+}

@@ -1,0 +1,20 @@
+export function o $kmax() {
+@s
+	%r =o copy 170141183460469231731687303715884105727
+	ret %r
+}
+export function o $kbig() {
+@s
+	%r =o copy 18446744073709551617
+	ret %r
+}
+export function o $kneg() {
+@s
+	%r =o copy -1
+	ret %r
+}
+export function o $ksmall() {
+@s
+	%r =o copy 42
+	ret %r
+}

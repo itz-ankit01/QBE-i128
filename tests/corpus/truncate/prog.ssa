@@ -1,0 +1,10 @@
+export function w $trw(o %a) {
+@s
+	%r =w copy %a
+	ret %r
+}
+export function l $trl(o %a) {
+@s
+	%r =l copy %a
+	ret %r
+}

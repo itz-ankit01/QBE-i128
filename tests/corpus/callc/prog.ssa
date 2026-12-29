@@ -1,0 +1,10 @@
+export function o $qadd(o %a, o %b) {
+@s
+	%r =o call $cadd(o %a, o %b)
+	ret %r
+}
+export function o $qmix(o %a, o %b, l %n) {
+@s
+	%r =o call $cmix(o %a, l %n, o %b)
+	ret %r
+}

@@ -1,0 +1,20 @@
+export function o $esw(w %a) {
+@s
+	%r =o extsw %a
+	ret %r
+}
+export function o $euw(w %a) {
+@s
+	%r =o extuw %a
+	ret %r
+}
+export function o $esl(l %a) {
+@s
+	%r =o extsl %a
+	ret %r
+}
+export function o $eul(l %a) {
+@s
+	%r =o extul %a
+	ret %r
+}

@@ -1,0 +1,10 @@
+export function $st(o %v, l %p) {
+@s
+	storeo %v, %p
+	ret
+}
+export function o $ld(l %p) {
+@s
+	%r =o loado %p
+	ret %r
+}

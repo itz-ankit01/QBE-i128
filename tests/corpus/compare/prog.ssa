@@ -1,0 +1,50 @@
+export function w $ceqo(o %a, o %b) {
+@s
+	%r =w ceqo %a, %b
+	ret %r
+}
+export function w $cneo(o %a, o %b) {
+@s
+	%r =w cneo %a, %b
+	ret %r
+}
+export function w $cslto(o %a, o %b) {
+@s
+	%r =w cslto %a, %b
+	ret %r
+}
+export function w $csleo(o %a, o %b) {
+@s
+	%r =w csleo %a, %b
+	ret %r
+}
+export function w $csgto(o %a, o %b) {
+@s
+	%r =w csgto %a, %b
+	ret %r
+}
+export function w $csgeo(o %a, o %b) {
+@s
+	%r =w csgeo %a, %b
+	ret %r
+}
+export function w $culto(o %a, o %b) {
+@s
+	%r =w culto %a, %b
+	ret %r
+}
+export function w $culeo(o %a, o %b) {
+@s
+	%r =w culeo %a, %b
+	ret %r
+}
+export function w $cugto(o %a, o %b) {
+@s
+	%r =w cugto %a, %b
+	ret %r
+}
+export function w $cugeo(o %a, o %b) {
+@s
+	%r =w cugeo %a, %b
+	ret %r
+}
